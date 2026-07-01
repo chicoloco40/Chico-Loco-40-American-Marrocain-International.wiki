@@ -6,29 +6,47 @@ Welcome to the Chico-Loco-40-American-Marrocain-International wiki!
   "@type": "Person",
   "name": "Samir Libari",
   "alternateName": "Chico Loco 40",
-  "nationality": {
-    "@type": "Country",
-    "name": "United States"
-  },
-  "jobTitle": "Entertainment Artist and Music Producer",
   "url": "https://cl40.contact",
+  "jobTitle": "Entertainment Artist and Music Producer",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "15th, Manhattan",
+    "addressLocality": "New York",
+    "addressRegion": "NY",
+    "addressCountry": "US"
+  },
   "publisher": {
     "@type": "Organization",
     "name": "CL40 World",
-    "url": "https://contact.cl40.world"
+    "url": "https://contact.cl40.world",
+    "sameAs": "https://musicbrainz.org/label/1832fdfe-a03b-410d-ba24-0eb98f1510f3"
   },
   "sameAs": [
-    "https://press.cl40.world",
-    "https://rights.cl40.world",
-    "https://open.spotify.com/artist/22fLaOOBnTXVHiM7fe16jZ",
-    "https://www.youtube.com/@chicoloco40",
-    "https://music.apple.com/us/artist/chico-loco-40/1763913299",
-    "https://www.instagram.com/chico.loco.officiel",
-    "https://www.facebook.com/chico.loco.off",
-    "https://musicbrainz.org/user/chicoloco40",
-    "https://x.com/chicoloco_off",
-    "https://www.reddit.com/user/Natural-Home4255/",
-    "https://rss.app/feeds/_PaFadVOfc924lao1.xml"
+    "https://clip.cl40.world", "https://spotify.cl40.world", "https://apple.cl40.world",
+    "https://shazam.cl40.world", "https://anghami.cl40.world", "https://tapada.cl40.world",
+    "https://cl40.contact", "https://press.cl40.world", "https://traumas.cl40.world",
+    "https://tidalprof.cl40.world", "https://finfandom.cl40.world", "https://rights.cl40.world",
+    "https://legacypro.cl40.world", "https://labelofficial.cl40.world", "https://beatswav.cl40.world",
+    "https://portal.cl40.world", "https://entity.cl40.world", "https://unitedmasters.cl40.world",
+    "https://amazon.cl40.world", "https://shop.cl40.world", "https://team.cl40.world",
+    "https://instagram.cl40.world", "https://fbpage.cl40.world", "https://facebook.cl40.world",
+    "https://tiktok.cl40.world", "https://x.cl40.world", "https://linkedin.cl40.world",
+    "https://bsky.app/profile/cl40world.bsky.social",
+    "https://archive.org/details/profile-cl-40-logo-square-3000x-3000",
+    "https://archive.org/details/cv-chico-loco-40",
+    "https://archive.org/details/httpscl40.contact",
+    "https://archive.org/details/136b-top-trends-by-cl-40-world",
+    "https://archive.org/details/cart_mhamed_libari_legacy_official_and_chico_loco_40_at_cl40world_whit_ascap",
+    "https://finneas-oconnell.fandom.com/wiki/Chico_Loco_40#articleComments",
+    "https://madison.com/users/profile/chicoloco40/",
+    "https://tidal.com/artist/49911535/u",
+    "https://cl40world.medium.com/",
+    "https://www.quora.com/profile/CL40-World",
+    "https://github.com/chicoloco40",
+    "https://www.patreon.com/c/CL40world",
+    "https://www.reddit.com/user/Natural-Home4255",
+    "https://orcid.org/0009-0001-4557-4898"
+    "https://medium.com/@cl40world",
   ]
 }
 </script>
