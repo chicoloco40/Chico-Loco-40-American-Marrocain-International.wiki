@@ -12,6 +12,11 @@ Welcome to the Chico-Loco-40-American-Marrocain-International wiki!
   },
   "jobTitle": "Entertainment Artist and Music Producer",
   "url": "https://cl40.contact",
+  "publisher": {
+    "@type": "Organization",
+    "name": "CL40 World",
+    "url": "https://contact.cl40.world"
+  },
   "sameAs": [
     "https://press.cl40.world",
     "https://rights.cl40.world",
@@ -22,7 +27,8 @@ Welcome to the Chico-Loco-40-American-Marrocain-International wiki!
     "https://www.facebook.com/chico.loco.off",
     "https://musicbrainz.org/user/chicoloco40",
     "https://x.com/chicoloco_off",
-    "https://www.reddit.com/user/Natural-Home4255/"
+    "https://www.reddit.com/user/Natural-Home4255/",
+    "https://rss.app/feeds/_PaFadVOfc924lao1.xml"
   ]
 }
 </script>
